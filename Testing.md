@@ -5,7 +5,7 @@ Note: Sometimes it needs 1-2 seconds for our dynamic content to get reloaded.
 ## 1. 
 For anonymous users, you can only view the details for movies listed on homepage or on popular-movies page. For the first one, just click the ‘More info’ to jump to movie details. In the details page, you can have the main information for that movie and the rate for that movie. Besides that, you cannot do nothing more. For the second one, just click the ‘Popular’ in the navbar to jump to popular-movies list. You can then do the same thing you do at the homepage.
 ## 2. 
-To register, just click ‘login’ in the navbar and then you’ll jump to login page. Click ‘Register’ button again to jump to register page. The username, password, url for your photo and user type are all required. Once register, you’ll start your journey at profile page.
+To register, just click ‘login’ in the navbar and then you’ll jump to login page. Click ‘Register’ button again to jump to register page. The username, password, url for your photo and user type are all required. Once registered, you’ll start your journey at profile page.
 ## 3. 
 To login, just click ‘login’ button at top right of the navbar. 
 For all types of authenticated users, you can edit your profile in your profile page. You can change your username, password, your profile photo, and even your type here. But be careful, you’ll always have to type your password here before updating even if you do not want to change your password. This is due to the bcrypt, we’re sorry for the inconvenience.
