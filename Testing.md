@@ -25,5 +25,5 @@ As mentioned before (part 4), you can see other users’ reviews at two places. 
 To add a movie to your favorite list, you need to go to the details page for that movie first. If you have not added this movie to your favorite, you’ll see an unfilled heart icon here. Just click it and this movie will be added to your list. You can check this via ‘Profile’ -> ‘Favorite List’. If you want to remove the movie from the list, just go back to the details page and you’ll see a filled heart icon here. Just click it and this movie will be removed from the list.
 ### 5.6 
 To search for a movie, just type the keywords on the navbar and click the ‘search’ button and you’ll see the results.
-### 6. 
+## 6. 
 For Unpaid User, use ‘bob’ and ‘bob’ as your username and password. All you can do is the same as above for paid user. But you must watch the advertisement when you log in and each time after you do a search.
