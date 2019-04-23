@@ -4,7 +4,7 @@ Now, online opinion has great influence on people when they are making the decis
 
 ## 2.Proposed Solution
 Movie Review is not only an online reviewing application, but also a platform for movie lovers to share their opinions about movies. Social interaction is implemented in our website that people can follow others and like others’ reviews. 
-We do not connection with the movie provider. And our expected profit is from advertisement and subscription. Thus, we can guarantee all the rate and reviews shown in our website must be real. No fake information is allowed. 
+We have no connection with movie promoters. And our expected profit is from advertisement and subscription. Thus, we can guarantee all the rate and reviews shown in our website must be real. No fake information is allowed. 
 There is one 3rd party API used in our web application: The Movie Database (TMDb) API. This API is used to help provide movie information for our website. As we can just get all extra information like casts directly from TMDb, we do not have to store these data in our database, which saves a lot of space. Moreover, it supports users to search for movies. 
 
 ## 3.Potential Users
