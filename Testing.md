@@ -16,7 +16,8 @@ For Paid User, use ‘alice’ and ‘alice’ as your username and password. On
 ### 5.1 
 To follow/unfollow others, there’re three ways to do that. First, just go to the review-list for a movie, and you can click the user’s name in each review and you’ll access his/her homepage and then you can follow/unfollow the user as there’s a button. Second, you can go to your or others’ home page and click ‘Follower’ and you’ll jump to follower-list page and you can follow/unfollow people here. Third, you can go to your or others’ home page and click ‘Following’ and you’ll jump to following-list page and you can follow/unfollow people here, too.
 ### 5.2
-To write a review, you need to go to the details page for that movie first. If you have not written a review for this movie, you’ll see a pen icon here. Just click it and you can go to the review-new page to write your review.
+To write a review, you need to go to the details page for that movie first. If you have not written a review for this movie, you’ll see a pen icon here. Just click it and you can go to the review-new page to write your review. The star rating in the movie detail page and rating list page shows the rate of the movie, where 0-1 point indicates one star, 1-2
+points indicates two stars, 2-3 points indicates three stars, 3-4 points indicates four stars, 4-5 points indicates five stars.
 ### 5.3 
 You can only delete your own reviews. There’re two ways to do that. First, just go to the review-list for a movie that you’ve written a review for it, and you’ll see a delete button at the bottom of your review. Second, you can go to your profile page and click ‘Review History’ and you’ll jump to your user-review page and you can delete your reviews here.
 ### 5.4 
